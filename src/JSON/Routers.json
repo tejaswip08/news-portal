@@ -1,0 +1,6 @@
+[
+  { "MenuName": "Home", "MenuRoute": "/home-page" },
+  { "MenuName": "Categories", "MenuRoute": "/categories" },
+  { "MenuName": "About Us", "MenuRoute": "/about-us" },
+  { "MenuName": "Contact Us", "MenuRoute": "/contact-us" }
+]
